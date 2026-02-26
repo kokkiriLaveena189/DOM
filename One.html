@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>JAVA SCRIPT</title>
+    </head>
+    <body>
+        <h1 id="headings">HELLO WORLD</h1>
+        <h2 id="headings">HOW ARE YOU</h2>
+        <p class="para 1">HAVE A GREAT DAY</p>
+        <h1 id="headings">this is heading</h1>
+        <button onclick="showMe()">clickme</button>
+        <script>
+            document.getElementById("headings").innerHTML="WELCOME"
+            document.getElementByClass("para1")[0].innerHTML="NICE TO MEET YOU"
+            document.getElementByTagName("h2").innerHTML="This is a new tag"
+            let newElement=document.createElement("h3")
+            newElement.innerHTML="BYEE"
+            document.body.appendChild(newElement)
+            document.getElementById("headings").remove()
+            function showMe(){
+                document.body.style.backgroundColor=" PINK ";
+            }
+        </script>
+    </body>
+</html>
